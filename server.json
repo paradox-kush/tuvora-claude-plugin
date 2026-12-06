@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "co.tuvora/tuvora",
+  "title": "Tuvora: tidy your own IPTV playlists and Live TV",
+  "description": "Manage your Tuvora player account: tidy your own playlists, hide, pin and group Live TV channels.",
+  "version": "1.0.0",
+  "websiteUrl": "https://tuvora.co/ai-assistants",
+  "repository": {
+    "url": "https://github.com/paradox-kush/tuvora-claude-plugin",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://tuvora.co/mcp"
+    }
+  ]
+}
